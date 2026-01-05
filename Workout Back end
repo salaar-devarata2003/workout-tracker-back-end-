@@ -1,0 +1,17 @@
+# Backend Environment Variables
+# Copy this file to .env and update the values
+
+# Server Port (Render/Railway will set this automatically)
+PORT=4000
+
+# JWT Secret - CHANGE THIS IN PRODUCTION (use a long random string)
+JWT_SECRET=your-super-secret-jwt-key-change-this-in-production
+
+# Database file path (relative to backend folder)
+DATABASE_PATH=./data/workouts.db
+
+# Frontend URL for CORS (comma-separated for multiple origins)
+# Leave empty or remove to allow all origins (for development)
+# For production, set to your frontend URLs:
+# CORS_ORIGIN=https://your-app.lovable.app,https://your-custom-domain.com
+CORS_ORIGIN=
